@@ -3048,3 +3048,78 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* ---------- Work experience (mirrors cv.html) ---------- */
+.experience-section {
+    width: min(100% - 2rem, 980px);
+    margin: clamp(2.5rem, 6vw, 4.5rem) auto 0;
+}
+
+.experience-list {
+    margin-top: 1.8rem;
+    display: grid;
+    gap: 1.2rem;
+}
+
+.experience-item {
+    padding: 1.3rem 1.4rem;
+    border-radius: 18px;
+    background: var(--panel);
+    border: 1px solid var(--border-soft);
+    border-left: 3px solid var(--accent);
+}
+
+.experience-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.3rem 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.experience-head h3 {
+    margin: 0;
+    font-size: 1.02rem;
+    color: var(--text);
+}
+
+.experience-head h3 span {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.experience-meta {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--accent-soft);
+    letter-spacing: 0.02em;
+}
+
+.experience-item ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 10px;
+}
+
+.experience-item li {
+    position: relative;
+    padding-left: 22px;
+    font-size: 0.9rem;
+    line-height: 1.62;
+    color: var(--muted);
+}
+
+.experience-item li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background: var(--gold-grad);
+}
