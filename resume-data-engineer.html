@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Eunice Muturi - Data Engineer</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<!--
+  Targeted at: Data Engineer, Inkomoko
+
+  ATS notes:
+  - Single column, linear reading order. No tables, grids, columns, text boxes,
+    icons or images. A parser reads this top to bottom.
+  - Standard headings: PROFESSIONAL SUMMARY, TECHNICAL SKILLS,
+    PROFESSIONAL EXPERIENCE, PROJECTS, EDUCATION.
+  - Dates are "Month YYYY - Month YYYY". Plain hyphens, no em dashes.
+  - Every link is a real anchor with the readable URL as its text, so the
+    URL survives even if a parser strips the href.
+  - Print to PDF with Ctrl+P. Links stay clickable in the PDF.
+    Do NOT "export as image" or print via a screenshot - that kills them.
+
+  STILL TO FILL: employer name, start date, cohort size, education.
+-->
+<style>
+  body{margin:0; background:#fff; color:#111; font:11pt/1.45 Arial, Helvetica, sans-serif}
+  .sheet{max-width:760px; margin:0 auto; padding:36px 44px 48px}
+  h1{margin:0 0 2px; font-size:20pt; font-weight:bold}
+  .role{margin:0 0 6px; font-size:12pt; font-weight:bold}
+  .contact{margin:0 0 4px; font-size:10pt}
+  h2{margin:20px 0 8px; font-size:11.5pt; font-weight:bold; text-transform:uppercase;
+     letter-spacing:.5px; border-bottom:1px solid #111; padding-bottom:3px}
+  h3{margin:12px 0 0; font-size:11pt; font-weight:bold}
+  h3:first-of-type{margin-top:0}
+  .meta{margin:1px 0 2px; font-size:10pt}
+  p{margin:0 0 7px}
+  ul{margin:4px 0 0; padding-left:20px}
+  li{margin-bottom:5px}
+  .skills p{margin:0 0 5px}
+
+  a{color:#14417a; text-decoration:underline}
+  a:hover{color:#000}
+
+  @page{size:A4; margin:14mm}
+  @media print{
+    .sheet{max-width:none; padding:0}
+    body{font-size:10pt; line-height:1.38}
+    h1{font-size:18pt}
+    a{color:#14417a; text-decoration:underline}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <h1>Eunice Muturi</h1>
+  <p class="role">Data Engineer</p>
+  <p class="contact">Nairobi, Kenya (EAT / UTC+3)</p>
+  <p class="contact">
+    Email: <a href="mailto:emuturi339@gmail.com">emuturi339@gmail.com</a>
+    | Phone: <a href="tel:+254769609550">+254 769 609 550</a>
+  </p>
+  <p class="contact">
+    LinkedIn: <a href="https://www.linkedin.com/in/eunice-muturi-7023b6342/">linkedin.com/in/eunice-muturi-7023b6342</a>
+    | GitHub: <a href="https://github.com/Eunice-ctrlz">github.com/Eunice-ctrlz</a>
+    | Portfolio: <a href="https://eunice-ctrlz.github.io/My_p0rtfolio/">eunice-ctrlz.github.io/My_p0rtfolio</a>
+  </p>
+
+  <h2>Professional Summary</h2>
+  <p>
+    Data engineer and Python developer with production experience building reliable, auditable data
+    pipelines over PostgreSQL. Writes data movement as tested software rather than as scripts, with a
+    focus on idempotent and incremental loads, reconciliation of duplicated or dropped events, data
+    quality checks that block bad output, and audit trails that make every record traceable. Experienced
+    handling sensitive personal data under access control, encryption and data minimisation requirements,
+    including health and financial records. Daily practice in Git, code review, CI/CD, Docker and written
+    documentation. Actively seeks structured mentorship and code review.
+  </p>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><strong>Programming:</strong> Python, SQL, TypeScript, JavaScript</p>
+    <p><strong>Databases and Data Warehousing:</strong> PostgreSQL, MongoDB, Redis, schema design, indexing, query optimisation, relational data modelling</p>
+    <p><strong>Data Engineering:</strong> ETL and ELT pipeline development, idempotent loads, incremental loads, checkpointing and replay, data reconciliation, data quality testing, data validation, batch processing, API and webhook data ingestion</p>
+    <p><strong>Data Analysis and Machine Learning:</strong> pandas, NumPy, scikit-learn, feature engineering, cross-validation, model evaluation</p>
+    <p><strong>Backend and APIs:</strong> Django, Django REST Framework, Django Ninja, FastAPI, Celery, REST API design</p>
+    <p><strong>DevOps and Tooling:</strong> Git, GitHub, CI/CD, Docker, Docker Compose, pytest, Linux, technical documentation and runbooks</p>
+    <p><strong>Data Governance and Security:</strong> Data protection and privacy controls, personally identifiable information (PII) handling, data minimisation, role-based access control (RBAC), JWT authentication, encryption at rest, audit logging, data lineage and traceability</p>
+    <p><strong>Currently developing:</strong> dbt, Dagster, data orchestration, pgvector and retrieval-augmented generation (RAG), MLOps</p>
+  </div>
+  <p>
+    Note on the final line: dbt and Dagster are in active self-directed study, not yet run in production.
+    Kafka and Spark are not yet part of my experience. Every other item above is demonstrated in the work
+    listed below.
+  </p>
+
+  <h2>Professional Experience</h2>
+  <!-- TODO(Eunice): fill in employer, exact contract job title, start month/year, cohort size. -->
+
+  <h3>Python Instructor and Technical Trainer, [Employer]</h3>
+  <p class="meta">Nairobi, Kenya | [Month YYYY] - Present</p>
+  <ul>
+    <li>Teach Python, data analysis with pandas, SQL and Git to cohorts of [N] trainees, taking complete beginners to working code.</li>
+    <li>Review trainee code and give structured written feedback on correctness, readability and design, running the same review loop used in professional engineering teams.</li>
+    <li>Design assessments and explicit grading criteria so results are reproducible between markers rather than dependent on who marked them.</li>
+    <li>Diagnose failures live in front of a class and explain the cause, the fix and the reasoning in plain language, then write it down so it can be reused.</li>
+    <li>Author and maintain course material, exercises and worked examples that other instructors teach from without further explanation.</li>
+    <li>Report cohort progress and assessment outcomes to programme stakeholders, translating results into what is working and what needs to change.</li>
+    <li>Maintain an active engineering practice alongside teaching: nine public repositories covering data ingestion, idempotent reconciliation, PostgreSQL modelling and applied machine learning.</li>
+  </ul>
+
+  <h2>Projects</h2>
+
+  <h3>Multi-Tenant Commerce Data Platform</h3>
+  <p class="meta">Python, Django, Celery, Redis, PostgreSQL, Docker |
+    <a href="https://github.com/Eunice-ctrlz/Whatsapp-ecommerce">github.com/Eunice-ctrlz/Whatsapp-ecommerce</a></p>
+  <ul>
+    <li>Idempotent, replay-safe ingestion of payment and messaging events, keyed on source transaction reference so retried or duplicated deliveries reconcile to the same state instead of double-processing, and an interrupted load resumes from the last committed state rather than restarting.</li>
+    <li>Per-tenant credential encryption at rest, JWT authentication and role-based access control enforcing tenant data isolation at the data layer rather than in query logic.</li>
+    <li>Celery and Redis task queues with bounded retries and failure handling that does not re-execute a completed side effect.</li>
+    <li>PostgreSQL schema and indexes modelled for the operational reporting queries they serve.</li>
+  </ul>
+
+  <h3>Automated Code Quality Evaluation Harness</h3>
+  <p class="meta">Python, pytest, structured scoring |
+    <a href="https://github.com/Eunice-ctrlz/AI-EVALUATION">github.com/Eunice-ctrlz/AI-EVALUATION</a></p>
+  <ul>
+    <li>Built a blocking quality gate: output failing the executable test suite is never reported as a pass, matching the contract required of a promotion-blocking data quality check.</li>
+    <li>Categorised failure modes so results identify the cause of a failure rather than only reporting a score, supporting root cause analysis.</li>
+    <li>Documented the scoring rubric and rules so a second reviewer reproduces the same verdict.</li>
+  </ul>
+
+  <h3>Clinical Risk Scoring Service</h3>
+  <p class="meta">Python, scikit-learn, Django Ninja, PostgreSQL, React |
+    <a href="https://github.com/Eunice-ctrlz/STI-PREDICTIVE-MODEL">github.com/Eunice-ctrlz/STI-PREDICTIVE-MODEL</a></p>
+  <ul>
+    <li>Random Forest risk scoring over sensitive health records, served through an API with a full audit trail recording inputs and outcome for every scored request, so an individual decision can be reconstructed and challenged.</li>
+    <li>Applied column-level data minimisation at the ingestion boundary: only fields consumed by the model are accepted and stored; all others are rejected.</li>
+    <li>Designed PostgreSQL schema and indexes for the aggregate analytical queries behind a county-level dashboard.</li>
+  </ul>
+
+  <h3>Loan Default Risk Model</h3>
+  <p class="meta">Python, pandas, NumPy, scikit-learn |
+    <a href="https://github.com/Eunice-ctrlz/Loan-predictor-model">github.com/Eunice-ctrlz/Loan-predictor-model</a></p>
+  <ul>
+    <li>Reproducible feature preparation and model comparison (K-Nearest Neighbours and Naive Bayes) across three risk bands over financial data, with cross-validated tuning and documented band definitions.</li>
+  </ul>
+
+  <h3>Kilimo Guru, Low-Connectivity Data Capture Platform</h3>
+  <p class="meta">Python, Django, service workers, M-Pesa Daraja |
+    <a href="https://github.com/Eunice-ctrlz/KILIMOGURU">github.com/Eunice-ctrlz/KILIMOGURU</a></p>
+  <ul>
+    <li>Offline-first data capture that queues records locally and reconciles them on reconnect without duplication, applying checkpoint-and-resume discipline at the point of collection.</li>
+    <li>Built for users on unreliable networks and shared devices, where partial writes are the default failure mode.</li>
+  </ul>
+
+  <h2>Education</h2>
+  <!-- TODO(Eunice): replace with your actual qualification, institution and years. -->
+  <h3>Bachelor of Science, Computer Science</h3>
+  <p class="meta">[Institution], [Location] | [YYYY] - [YYYY]</p>
+
+</div>
+</body>
+</html>
