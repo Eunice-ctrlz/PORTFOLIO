@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sherehe-KE — a live, anonymous nightlife heat map for Nairobi by Eunice Muturi: FastAPI, PostGIS spatial queries, Redis, Celery and WebSockets behind a React 19 map client.">
+    <meta property="og:title" content="Sherehe-KE | Eunice Muturi">
+    <meta property="og:description" content="Real-time nightlife heat map for Nairobi: anonymous pulses that decay over three hours, PostGIS viewport queries, Redis caching and live WebSocket updates.">
+    <meta property="og:type" content="article">
+    <title>Sherehe-KE | Eunice Muturi</title>
+    <link rel="icon" type="image/png" href="../images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="project-page">
+    <header>
+        <div class="project-topbar">
+            <a class="project-brand" href="../index.html">EUNICE M.</a>
+            <nav class="project-nav">
+                <a href="../index.html#portfolio">Work</a>
+                <a href="../index.html#expertise">Expertise</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+            <a class="btn btn-alt" href="../index.html#contact">Get in Touch</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= HERO ================= -->
+        <section class="project-hero">
+            <div class="project-shell">
+                <a class="project-back-link" href="../index.html#portfolio"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Projects</a>
+                <p class="eyebrow">Geospatial &middot; Real-time &middot; Live in production</p>
+                <h1 class="project-title">Sherehe-KE</h1>
+                <p class="project-intro">A live heat map of Nairobi's nightlife. Anyone at a venue taps <strong>Pulse</strong> to say &ldquo;it's happening here&rdquo; &mdash; no account, no tracking. Pulses glow on the map, fade linearly over three hours and then disappear, so the map always shows <em>right now</em>, not last week. FastAPI and PostGIS on the back end, Redis and Celery for speed and housekeeping, WebSockets for live updates, React 19 on the front.</p>
+
+                <div class="project-tags">
+                    <span>FastAPI</span>
+                    <span>PostgreSQL + PostGIS</span>
+                    <span>Redis</span>
+                    <span>Celery</span>
+                    <span>WebSockets</span>
+                    <span>React 19</span>
+                    <span>Leaflet</span>
+                    <span>Docker</span>
+                </div>
+
+                <div class="project-actions">
+                    <a class="btn btn-demo" href="https://sherehe.mkontech.app/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Open Live App</a>
+                    <a class="btn btn-alt" href="https://github.com/Eunice-ctrlz/Sherehe-KE" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View Repository</a>
+                </div>
+
+                <div class="case-notice">
+                    <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
+                    <p><strong>Built mobile-first:</strong> open it on your phone for the intended experience &mdash; it's designed to be used standing outside a club, one thumb, one tap.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PREVIEW ================= -->
+        <section class="project-preview-wrap">
+            <div class="project-shell project-preview-card">
+                <div class="project-browser-bar">
+                    <span class="project-browser-dot red"></span>
+                    <span class="project-browser-dot yellow"></span>
+                    <span class="project-browser-dot green"></span>
+                    <span class="project-browser-url">sherehe.mkontech.app</span>
+                    <a class="project-browser-open" href="https://sherehe.mkontech.app/" target="_blank" rel="noopener">Open <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </div>
+                <div class="project-live-frame">
+                    <iframe src="https://sherehe.mkontech.app/" title="Live preview of the Sherehe-KE nightlife heat map" loading="lazy" referrerpolicy="no-referrer"></iframe>
+                </div>
+            </div>
+            <p class="project-frame-note">Live embed of the production app. If it doesn't load in your browser, <a href="https://sherehe.mkontech.app/" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+        </section>
+
+        <!-- ================= LIGHTHOUSE ================= -->
+        <section class="project-shell case-section lh-section" data-lh hidden>
+            <div class="lh-head">
+                <div>
+                    <h2 class="case-heading">Lighthouse <span>scores</span></h2>
+                    <p class="case-lead">Google Lighthouse audit of the live production app &mdash; not a local build.</p>
+                </div>
+                <div class="lh-tabs" role="group" aria-label="Device">
+                    <button type="button" data-strategy="mobile">Mobile</button>
+                    <button type="button" data-strategy="desktop">Desktop</button>
+                </div>
+            </div>
+            <div class="lh-body"></div>
+            <p class="lh-date">Audited <span data-lh-date></span> with Google PageSpeed Insights. <a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fsherehe.mkontech.app%2F" target="_blank" rel="noopener">Re-run it yourself</a>.</p>
+        </section>
+
+        <!-- ================= SYSTEM NUMBERS ================= -->
+        <section class="project-shell case-section">
+            <h2 class="case-heading">The system <span>in numbers</span></h2>
+            <p class="case-lead">The rules that shape the map, each enforced in code rather than in a policy document.</p>
+
+            <div class="metric-grid">
+                <div class="metric-card">
+                    <strong>3 h</strong>
+                    <span>Pulse lifetime</span>
+                    <small>Linear decay, then off the map</small>
+                </div>
+                <div class="metric-card">
+                    <strong>1 / h</strong>
+                    <span>Pulse limit</span>
+                    <small>Per device, enforced in Redis</small>
+                </div>
+                <div class="metric-card">
+                    <strong>60 s</strong>
+                    <span>Heat cache</span>
+                    <small>Per map viewport</small>
+                </div>
+                <div class="metric-card">
+                    <strong>48 h</strong>
+                    <span>Data retention</span>
+                    <small>Device history purged nightly</small>
+                </div>
+                <div class="metric-card">
+                    <strong>0</strong>
+                    <span>Sign-ups needed</span>
+                    <small>Anonymous by design</small>
+                </div>
+                <div class="metric-card">
+                    <strong>4</strong>
+                    <span>Scheduled jobs</span>
+                    <small>Celery Beat housekeeping</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROBLEM / ROLE ================= -->
+        <section class="project-shell project-info-grid">
+            <article class="project-panel">
+                <h2>The Problem</h2>
+                <p>On a Friday night in Nairobi, the question isn't &ldquo;what events exist&rdquo; &mdash; ticket sites answer that. It's &ldquo;where is it actually popping <em>right now</em>?&rdquo; Listings can't tell you a venue is empty at 11 PM, and social posts are scattered and hours old by the time you see them.</p>
+                <p>The honest signal is people who are physically there. The hard part is collecting it without making anyone sign up, and without building a location-tracking product nobody should trust.</p>
+            </article>
+            <article class="project-panel">
+                <h2>My Role</h2>
+                <p>Sole developer, end to end: product design, the spatial data model, the FastAPI back end, background workers, the React client and the Docker-based deployment pipeline.</p>
+                <ul>
+                    <li>PostGIS data model &amp; migrations</li>
+                    <li>REST + WebSocket API design</li>
+                    <li>Redis caching &amp; rate limiting</li>
+                    <li>Celery workers &amp; scheduling</li>
+                    <li>React map client &amp; UX</li>
+                    <li>Docker &amp; CI image pipeline</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- ================= ARCHITECTURE ================= -->
+        <section class="project-shell case-section">
+            <h2 class="case-heading">System <span>architecture</span></h2>
+            <p class="case-lead">A mobile web client, a FastAPI service over PostGIS, Redis in the middle for caching, rate limits and pub/sub, and Celery doing the clean-up nobody should have to remember.</p>
+
+            <div class="arch-flow">
+                <div class="arch-col">
+                    <h3><i class="fa-brands fa-react" aria-hidden="true"></i> Client</h3>
+                    <ul>
+                        <li>React 19 + Vite + Tailwind 4</li>
+                        <li>Leaflet dark-mode map</li>
+                        <li>Zustand state store</li>
+                        <li>Map &middot; Events &middot; Discover &middot; Profile</li>
+                        <li>Served by nginx in Docker</li>
+                    </ul>
+                </div>
+                <span class="arch-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                <div class="arch-col">
+                    <h3><i class="fa-solid fa-server" aria-hidden="true"></i> API</h3>
+                    <ul>
+                        <li>FastAPI + Pydantic</li>
+                        <li><code>POST /api/v1/pulse</code></li>
+                        <li><code>GET /api/v1/heat</code> (viewport)</li>
+                        <li><code>WS /api/v1/live</code></li>
+                        <li><code>/events</code> &middot; <code>/squads</code> &middot; <code>/users</code></li>
+                    </ul>
+                </div>
+                <span class="arch-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                <div class="arch-col">
+                    <h3><i class="fa-solid fa-database" aria-hidden="true"></i> Data &amp; workers</h3>
+                    <ul>
+                        <li>PostgreSQL 16 + PostGIS</li>
+                        <li>SQLAlchemy + GeoAlchemy2, Alembic</li>
+                        <li>Redis: cache, limits, pub/sub</li>
+                        <li>Celery worker + Beat</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="module-grid">
+                <div class="module-card"><i class="fa-solid fa-bolt" aria-hidden="true"></i><h4>pulse</h4><p>Accepts a pulse, rate-limits the device, awards points and publishes it for live delivery.</p></div>
+                <div class="module-card"><i class="fa-solid fa-fire" aria-hidden="true"></i><h4>heat</h4><p>Returns the pulses inside the map's current bounding box as GeoJSON, with decay applied at read time.</p></div>
+                <div class="module-card"><i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i><h4>live</h4><p>WebSocket endpoint; each client registers its viewport and only receives pulses inside it.</p></div>
+                <div class="module-card"><i class="fa-solid fa-user-group" aria-hidden="true"></i><h4>squads</h4><p>Friends create a squad, share a 6-character invite code and see each other's latest pulse.</p></div>
+                <div class="module-card"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i><h4>events</h4><p>Upcoming events for the next seven days, joined to venue coordinates so they sit on the same map.</p></div>
+                <div class="module-card"><i class="fa-solid fa-id-badge" aria-hidden="true"></i><h4>user</h4><p>Anonymous profile keyed on a hashed device ID: points, level, display name and avatar.</p></div>
+            </div>
+        </section>
+
+        <!-- ================= LIFE OF A PULSE ================= -->
+        <section class="project-shell case-section">
+            <h2 class="case-heading">The life of <span>a pulse</span></h2>
+            <p class="case-lead">From one tap outside a club to a glow on everyone else's map &mdash; and then, three hours later, to nothing.</p>
+
+            <ol class="pipeline-steps">
+                <li>
+                    <span class="step-num">01</span>
+                    <h3>Tap</h3>
+                    <p>The client sends coordinates, an optional venue name and an anonymous device ID to <code>POST /pulse</code>.</p>
+                </li>
+                <li>
+                    <span class="step-num">02</span>
+                    <h3>Anonymise</h3>
+                    <p>The device ID is salted and SHA-256 hashed before it touches the database. The raw ID is never stored.</p>
+                </li>
+                <li>
+                    <span class="step-num">03</span>
+                    <h3>Gate</h3>
+                    <p>A Redis key with a one-hour TTL blocks repeat pulses from the same device, so one person can't fake a crowd.</p>
+                </li>
+                <li>
+                    <span class="step-num">04</span>
+                    <h3>Store &amp; reward</h3>
+                    <p>The pulse is saved as a PostGIS point, the device earns 10 points and levels up from Rookie to Insider to Influencer.</p>
+                </li>
+                <li>
+                    <span class="step-num">05</span>
+                    <h3>Broadcast</h3>
+                    <p>The pulse is published on Redis pub/sub as GeoJSON and pushed over WebSockets to clients whose viewport contains it.</p>
+                </li>
+                <li>
+                    <span class="step-num">06</span>
+                    <h3>Fade &amp; purge</h3>
+                    <p>Intensity is computed as <code>1 &minus; age/3h</code> on every read. Celery removes expired pulses every five minutes and device history nightly.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- ================= DECISIONS ================= -->
+        <section class="project-shell case-section">
+            <h2 class="case-heading">Engineering <span>decisions</span></h2>
+
+            <div class="decision-grid">
+                <article class="decision-card">
+                    <h3>Decay at read time</h3>
+                    <p>Intensity isn't stored and updated by a cron job &mdash; it's derived from the pulse's age whenever the map asks. There's no window where the map shows a stale value because a job hasn't run yet.</p>
+                </article>
+                <article class="decision-card">
+                    <h3>Query the viewport, not the city</h3>
+                    <p>The map sends its bounding box and PostGIS answers with <code>ST_Intersects</code> against a spatial index. Panning across Westlands never loads pulses from Karen.</p>
+                </article>
+                <article class="decision-card">
+                    <h3>Viewport-filtered WebSockets</h3>
+                    <p>Each socket registers the area it's looking at, and new pulses are only sent to clients who can see them &mdash; instead of broadcasting every event to every phone.</p>
+                </article>
+                <article class="decision-card">
+                    <h3>Privacy as architecture</h3>
+                    <p>No accounts, hashed device IDs, pulses not continuous tracking, and a 48-hour retention window enforced by a scheduled job. The safest location data is data you deliberately don't keep.</p>
+                </article>
+                <article class="decision-card">
+                    <h3>Degrade, don't fail</h3>
+                    <p>Every Redis call is wrapped so that if the cache goes down the API keeps serving from PostGIS. Losing the cache costs speed, not availability.</p>
+                </article>
+                <article class="decision-card">
+                    <h3>Gamify honesty</h3>
+                    <p>Points and levels reward pulsing, while the hourly limit stops farming. The incentive pushes toward accurate, spread-out signal rather than spam.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= TESTING & DELIVERY ================= -->
+        <section class="project-shell case-section">
+            <h2 class="case-heading">Testing &amp; <span>delivery</span></h2>
+            <p class="case-lead">Integration tests run against a real PostGIS database rather than SQLite, because spatial queries are exactly what a fake database would get wrong.</p>
+
+            <div class="run-grid">
+                <div class="run-block">
+                    <h3><i class="fa-solid fa-vial-circle-check" aria-hidden="true"></i> Pytest suite</h3>
+                    <p class="run-note">Each test runs inside a database transaction that is rolled back afterwards, so tests never leave data behind. The suite covers:</p>
+                    <ul class="evidence-list">
+                        <li><strong>Pulse endpoint</strong> &mdash; dropping a pulse end to end</li>
+                        <li><strong>Squad creation</strong> &mdash; invite code generation and auto-join</li>
+                        <li><strong>Squad joining</strong> &mdash; joining by code</li>
+                        <li><strong>Profiles</strong> &mdash; reading and updating an anonymous profile</li>
+                    </ul>
+                </div>
+                <div class="run-block">
+                    <h3><i class="fa-brands fa-docker" aria-hidden="true"></i> Container pipeline</h3>
+                    <p class="run-note">Every push to <code>main</code> triggers a GitHub Actions workflow that builds the API and the nginx-served front end as Docker images, tags them with the commit SHA and publishes them to Docker Hub. Production runs from a dedicated Compose file:</p>
+                    <pre><code>docker-compose.prod.yml
+  &#9500;&#9472; postgres        PostGIS 16
+  &#9500;&#9472; redis           Redis 7
+  &#9500;&#9472; api             FastAPI
+  &#9500;&#9472; celery_worker   background tasks
+  &#9500;&#9472; celery_beat     scheduler
+  &#9492;&#9472; frontend        nginx</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ROADMAP ================= -->
+        <section class="project-shell case-section">
+            <h2 class="case-heading">What's <span>next</span></h2>
+            <div class="roadmap">
+                <div class="roadmap-item"><i class="fa-solid fa-ticket" aria-hidden="true"></i><div><h3>Live event sources</h3><p>The daily import pipeline, venue matching and de-duplication are built; the next step is plugging in a production parser for TicketSasa and other Kenyan ticketing sites.</p></div></div>
+                <div class="roadmap-item"><i class="fa-solid fa-door-open" aria-hidden="true"></i><div><h3>&ldquo;The Door&rdquo; intel</h3><p>Crowd-sourced status tags on a pulse &mdash; free entry, paid, packed line, walk right in &mdash; persisted server-side so the whole map benefits.</p></div></div>
+                <div class="roadmap-item"><i class="fa-solid fa-car" aria-hidden="true"></i><div><h3>Safer nights out</h3><p>One-tap Uber and Bolt deep links from a hot zone, so nobody is typing a venue address at 2 AM.</p></div></div>
+                <div class="roadmap-item"><i class="fa-solid fa-store" aria-hidden="true"></i><div><h3>Verified venues</h3><p>Let club owners claim their venue and pay for a promoted &ldquo;flare&rdquo; on the map &mdash; the path to revenue.</p></div></div>
+            </div>
+        </section>
+
+        <!-- ================= CTA ================= -->
+        <section class="project-shell case-cta">
+            <h2>Want the tour under the hood?</h2>
+            <p>Read the code on GitHub, or ask me to walk you through the spatial queries, the WebSocket fan-out or the worker design.</p>
+            <div class="project-actions">
+                <a class="btn" href="../index.html#contact">Get in Touch</a>
+                <a class="btn btn-alt" href="https://github.com/Eunice-ctrlz/Sherehe-KE" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View Repository</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="project-footer">
+        <div class="project-footer-inner">
+            <a class="project-brand" href="../index.html">EUNICE M.</a>
+            <div class="project-footer-links">
+                <a href="https://www.linkedin.com/in/eunice-muturi-7023b6342/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/Eunice-ctrlz" target="_blank" rel="noopener">GitHub</a>
+                <a href="../index.html#contact">Email</a>
+            </div>
+            <div class="project-footer-copy">&copy; <span id="year"></span> Eunice Muturi. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!--
+      LIGHTHOUSE SCORES — paste real numbers from https://pagespeed.web.dev
+      Scores are 0–100 numbers (no quotes). Vitals are text, e.g. "1.2 s", "0.01", "40 ms".
+      The score panel stays hidden until all four scores are filled in for at least one device.
+    -->
+    <script type="application/json" id="lighthouse-data">
+    {
+        "tested": "",
+        "mobile":  { "performance": null, "accessibility": null, "bestPractices": null, "seo": null,
+                     "fcp": "", "lcp": "", "tbt": "", "cls": "", "si": "" },
+        "desktop": { "performance": null, "accessibility": null, "bestPractices": null, "seo": null,
+                     "fcp": "", "lcp": "", "tbt": "", "cls": "", "si": "" }
+    }
+    </script>
+    <script src="../lighthouse.js" defer></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
